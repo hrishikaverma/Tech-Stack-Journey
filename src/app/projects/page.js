@@ -104,7 +104,22 @@ export default function Projects() {
       image: "/projects/tech.jpg",
       details:
         "A web-based electricity billing system that manages CRUD operations for users and admins, built with MongoDB and React.",
-    }
+    },
+    {
+  id: 7,
+  title: "Vintage Brew Café",
+  description: "A cozy café website design brought to life with smooth TypeScript interactions.",
+  techStack: "TypeScript, React.js, CSS, Figma",
+  difficulty: "Intermediate",
+  github: "https://github.com/hrishikaverma/vintage-brew-c1", 
+  live: "https://vintagebrewc1.netlify.app//", 
+  status: "In Progress", 
+  year: 2025,
+  image: "/projects/vintagebrew.jpg",
+  details:
+    "A visually rich café website inspired by Figma design, implemented using React with TypeScript for dynamic UI and reusable components. Features elegant typography, warm color palettes, and smooth animations to capture the café’s vintage essence.",
+}
+
   ];
 
   const filteredProjects = projects
